@@ -7,14 +7,14 @@ const Navbar = () => {
   let { cart } = useContext(MyProduct);
 
   return (
-    <div className="h-12 px-10 bg-gray-300 flex items-center justify-between">
+    <div className="h-12 px-10 bg-gray-900 flex items-center justify-between">
       <p>E-commerce</p>
 
       <div className="flex gap-2 font-semibold">
         <NavLink
           to="/"
           className={({ isActive }) =>
-            isActive ? "text-red-600" : "text-black"
+            isActive ? "text-red-700" : "text-black"
           }
           end
         >
