@@ -8,7 +8,7 @@ const Navbar = () => {
 
   return (
     <div className="h-12 px-10 bg-gray-500 flex items-center justify-between">
-      <p>E-commerce</p>
+      <p>E-COMMERCE</p>
 
       <div className="flex gap-2 font-semibold">
         <NavLink
